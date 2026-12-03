@@ -3,6 +3,12 @@
   "vlog": null,
   "clips": [
     {
+      "id": "bXkZ2ot-Xsk",
+      "title": "不要完全信任自動選字！",
+      "date": "2026-12-03",
+      "is_vlog": false
+    },
+    {
       "id": "FpM1fbUFTyw",
       "title": "你有發現成語都是把一個故事濃縮成四個字嗎？",
       "date": "2026-12-02",
@@ -78,12 +84,6 @@
       "id": "ufs5SJtPqm0",
       "title": "都是外洩：洩露vs 洩漏",
       "date": "2026-11-19",
-      "is_vlog": false
-    },
-    {
-      "id": "OsP2DBXNdJ8",
-      "title": "分布vs分佈 布局vs 佈局",
-      "date": "2026-11-18",
       "is_vlog": false
     }
   ]
