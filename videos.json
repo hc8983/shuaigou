@@ -3,6 +3,12 @@
   "vlog": null,
   "clips": [
     {
+      "id": "kzSFxpeLv5Q",
+      "title": "到國外喝麥當勞奶昔",
+      "date": "2026-12-06",
+      "is_vlog": false
+    },
+    {
       "id": "QKHJZBZdjYk",
       "title": "學生寫作不夠細膩？缺乏細節？",
       "date": "2026-12-04",
@@ -78,12 +84,6 @@
       "id": "ngPwvuppGqs",
       "title": "關於那些沒經過思考的答案",
       "date": "2026-11-21",
-      "is_vlog": false
-    },
-    {
-      "id": "EHHSS0gVecg",
-      "title": "成語腦筋急轉彎6",
-      "date": "2026-11-20",
       "is_vlog": false
     }
   ]
