@@ -3,6 +3,12 @@
   "vlog": null,
   "clips": [
     {
+      "id": "KCXKRZp2tUU",
+      "title": "范蠡是個成功的商人",
+      "date": "2026-12-08",
+      "is_vlog": false
+    },
+    {
       "id": "truLFlRK_4Q",
       "title": "如果有人叫你吃屎",
       "date": "2026-12-07",
@@ -78,12 +84,6 @@
       "id": "gvC6ZM-L5_M",
       "title": "怎麼跟學生說寫作「邏輯」",
       "date": "2026-11-23",
-      "is_vlog": false
-    },
-    {
-      "id": "gk9axtz0fXs",
-      "title": "關於那些大阪的記憶碎片",
-      "date": "2026-11-22",
       "is_vlog": false
     }
   ]
